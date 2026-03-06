@@ -625,8 +625,8 @@ body::before{
 
 <script>
 /* ══════ SUPABASE 設定（填入你的金鑰） ══════ */
-const SUPABASE_URL = https://ctihrueqkxbnctebbnyn.supabase.co
-const SUPABASE_KEY = sb_publishable_3b3l6_Vlceh0Ave3p9ss7w_2JL-MJPM
+const SUPABASE_URL = 'https://ctihrueqkxbnctebbnyn.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_3b3l6_Vlceh0Ave3p9ss7w_2JL-MJPM';
 
 async function sbFetch(path, method='GET', body=null){
   const opts={method, headers:{'apikey':SUPABASE_KEY,'Authorization':'Bearer '+SUPABASE_KEY,'Content-Type':'application/json','Prefer':'return=representation'}};
